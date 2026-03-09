@@ -718,3 +718,11 @@ class TestBindings(TestCase):
         fake_mesh_name = "FakeMesh"
         vertices = np.empty((0, 4), dtype=int)
         participant.set_mesh_quads(fake_mesh_name, vertices)
+
+    def test_get_solver_imbalance(self):
+        participant = precice.Participant("test", "dummy.xml", 0, 1)
+        self.assertEqual(participant.get_solver_imbalance(), 0.0)
+    
+    def test_get_solver_imbalance(self):
+        participant = precice.Participant("test", "dummy.xml", 0, 1)
+        self.assertEqual(participant.get_imbalance_factor(), 0.0)

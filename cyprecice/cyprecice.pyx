@@ -1275,6 +1275,12 @@ cdef class Participant:
         """
         self.thisptr.stopLastProfilingSection()
 
+    def get_solver_imbalance(self):
+        return self.thisptr.getSolverImbalance()
+
+    def get_imbalance_factor(self):
+        return self.thisptr.getImbalanceFactor()
+
 def get_version_information ():
     """
     Returns

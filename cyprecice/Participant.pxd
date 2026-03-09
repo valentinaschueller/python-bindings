@@ -97,5 +97,11 @@ cdef extern from "precice/precice.hpp" namespace "precice":
 
         void stopLastProfilingSection()
 
+        # Experimental solver imbalance API
+
+        double getSolverImbalance()
+
+        double getImbalanceFactor()
+
 cdef extern from "precice/Tooling.hpp" namespace "precice":
     string getVersionInformation()

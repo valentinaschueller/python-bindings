@@ -241,6 +241,14 @@ void Participant::getMeshVertexIDsAndCoordinates(
   }
 }
 
+double Participant::getSolverImbalance() {
+  return 0.0;
+}
+
+double Participant::getImbalanceFactor() {
+  return 0.0;
+}
+
 void Participant::writeGradientData(
     precice::string_view meshName, precice::string_view dataName,
     precice::span<const precice::VertexID> vertices,
